@@ -106,3 +106,11 @@ Interactive year, category and shipping mode filters are included where applicab
 This project demonstrates an end-to-end data analytics workflow, from data preparation and exploratory analysis to SQL querying and interactive dashboard development.
 
 It helped develop practical skills in Python, SQL, PostgreSQL, data visualisation and Power BI while translating raw business data into actionable insights.
+
+## Dashboard Screenshots
+
+### Page 1 – Sales Insights
+![Sales Insights](page1_sales_insights.png)
+
+### Page 2 – Performance Overview
+![Performance Overview](page2_performance_overview.png)
